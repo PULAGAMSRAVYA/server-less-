@@ -1,0 +1,27 @@
+{
+  "name": "serverless-event-simulator-capstone",
+  "version": "1.0.0",
+  "description": "Serverless Local Development Environment with Faithful Event Simulation - B.Tech CS Capstone Project",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "setup": "npm run install:frontend && npm run install:backend",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "serverless",
+    "simulation",
+    "local-development",
+    "capstone",
+    "event-driven"
+  ],
+  "author": "Capstone Team",
+  "license": "MIT"
+}
